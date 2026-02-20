@@ -17,6 +17,8 @@ While it might not be good style, simply from the `Document`, using `document.ge
 <div class="myMessage" id="${crypto.randomUUID()}" style="color: white; font-size: large; font-weight: bold;">${keys.get(response.choice)}</div>
 ```
 we can then select all `ChatMessage`s created by the `Macro` by `document.querySelectorAll('.myMessage')` which gives us the messages with unique IDs for further processing with direct access:
+<img width="511" height="151" alt="image" src="https://github.com/user-attachments/assets/ef881d70-4c16-4d22-946d-e88d276a1ffa" />
+
 
 # Sources
 - https://developer.mozilla.org/en-US/docs/Web/API/Document
