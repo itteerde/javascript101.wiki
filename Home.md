@@ -13,6 +13,10 @@ I'll lazily quote Wikipedia:
 
 (https://en.wikipedia.org/wiki/JavaScript, 2026-02-20)
 
+
+I'll be a bit more blunt in my commentary. JavaScript was rushed out to be the first to market with a minimum viable product, and very much driven by marketing and sales needs, giving the world a deeply flawed basic desing. When it did however succeed, in my opinion because of a combination of first mover advantage and a really bad product strategy at Microsoft at the time, the world had to deal with what they had, and they did an amazing job with that. Once standardization was accepted by the previous IP holder, giving up all associated control/ rights, the community (in this case all interacting with the web) created many possible avenues forward, and the [ECMAScript Standardization](https://en.wikipedia.org/wiki/ECMAScript) made JavaScript first a viable, then the only, solution for web based frontend development. After Google prevented the performance collapse with [V8](https://en.wikipedia.org/wiki/V8_(JavaScript_engine)) JavaScript is the accepted, and only remaining, language on the web frontend (which increasingly almost everything except gaming GUIs become).
+
+
 # HTML
 
 ## Basics
