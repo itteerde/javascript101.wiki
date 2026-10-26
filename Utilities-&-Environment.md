@@ -13,6 +13,13 @@ Get-ChildItem -Path C:\Windows\System32\*.txt -Recurse |
     Select-String -Pattern 'Microsoft' -CaseSensitive
 ```
 
+For example trying to figure out if the weapon trait `Brutal` really works automated
+```powershell
+# from the daggerheart repository directory (the line break is optional. you probably would type it in one line if you use it alone, not part of a longer script)
+Get-ChildItem -Filter *.mjs -Recurse | 
+    Select-String -Pattern "Brutal" -CaseSensitive
+```
+
 For a (in the basic use) more simple alternative there is finally a real Windows version of what grep always did for UNIX and Linux. ripgrep is a Rust replacement for grep, and also available for Windows without the headache that was making GNU tools available for Windows, available through winget, too, so worth installing.
 ```powershell
 winget install -e --id BurntSushi.ripgrep.MSVC
