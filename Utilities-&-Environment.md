@@ -54,7 +54,7 @@ lg = lg1
 	defaultBranch = main
 ```
 
-My diff (`core.pager`) requires [pager](https://github.com/dandavison/delta), another Rust open source too, which can be installed via winget
+My diff (`core.pager`) requires [delta](https://github.com/dandavison/delta), another Rust open source too, which can be installed via winget
 ```powershell
 winget install dandavison.delta
 ```
