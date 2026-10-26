@@ -5,6 +5,61 @@ A version control system (VCS) is essential for any non-trivial development (I'd
 - [Git User Manual](https://git-scm.com/docs/user-manual)
 
 
+### Configuration
+
+You can configure and customize git extensively. Some configuration is basically essential, some is up to taste. You can access/edit your git configuration by
+```powershell
+git config --global --edit
+```
+which will open your configured editor (should be notepad++).
+
+My current configuration is
+```txt
+[user]
+	name = Erik Itter
+	email = <my email address, no real reason to hide it here as it is public in the public repos with the commits anyways>
+	signingkey = C:\\Users\\eriki\\.ssh\\id_rsa.pub
+[core]
+	sshCommand = C:/Windows/System32/OpenSSH/ssh.exe
+    pager = delta
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[commit]
+	gpgsign = false
+[gpg]
+	format = ssh
+[diff]
+	tool = vscode
+[difftool "vscode"]
+	cmd = code --wait --diff $LOCAL $REMOTE
+[interactive]
+    diffFilter = delta --color-only
+
+[delta]
+    navigate = true  # use n and N to move between diff sections
+    dark = true      # or light = true, or omit for auto-detection
+    side-by-side = true
+
+[merge]
+    conflictStyle = zdiff3
+
+[alias]
+lg1 = log --graph --abbrev-commit --decorate --format=format:'%C(bold blue)%h%C(reset) - %C(bold green)(%ar)%C(reset) %C(white)%s%C(reset) %C(dim white)- %an%C(reset)%C(auto)%d%C(reset)' --all
+lg2 = log --graph --abbrev-commit --decorate --format=format:'%C(bold blue)%h%C(reset) - %C(bold cyan)%aD%C(reset) %C(bold green)(%ar)%C(reset)%C(auto)%d%C(reset)%n''          %C(white)%s%C(reset) %C(dim white)- %an%C(reset)'
+lg = lg1
+[init]
+	defaultBranch = main
+```
+
+My diff (`core.pager`) requires pager, which can be installed via winget
+```powershell
+winget install dandavison.delta
+```
+
+
 ## Powershell
 
 - Select-String: [Searching by String Content](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/select-string?view=powershell-7.6)
