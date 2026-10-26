@@ -17,3 +17,18 @@ For a (in the basic use) more simple alternative there is finally a real Windows
 ```powershell
 winget install -e --id BurntSushi.ripgrep.MSVC
 ```
+
+
+## ripgrep
+
+For a (in the basic use) more simple alternative to Powershell's `Select-String` there is finally a real Windows version of what grep always did for UNIX and Linux. ripgrep is a Rust replacement for grep, and also available for Windows without the headache that was making GNU tools available for Windows, available through winget, too, so worth installing.
+```powershell
+# install ripgrep via winget in Powershell
+winget install -e --id BurntSushi.ripgrep.MSVC
+```
+
+For example finding how the weapon feature `Brutal` is implemented
+```powershell
+rg -s 'Brutal'
+```
+in the root directory of the daggerheart repository displays just eight lines containing 'Brutal' in five files, where it is from the context quite obvious that 'module\dice\damageRoll.mjs' (line 303) has what I was looking for, giving me confidence that indeed it will be working as inteted. This is how one often will be able to find the relevant places in code without having to do any debugging. Of course it is even more effektive when trying to remember where one put something yourself.
